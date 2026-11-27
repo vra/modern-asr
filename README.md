@@ -40,7 +40,6 @@
 ```bash
 pip install modern-asr
 ```
-
 Dependencies and model weights are **installed automatically** the first time you use a model — just type its name:
 
 ```python
